@@ -3,30 +3,63 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#C2553A">
 <title>سياسة الخصوصية: تحدي الديرة | Privacy Policy: Tahadi Al-Deera</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@500;600;700&amp;family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
 <style>
-  :root { --green: #1B6B4A; --bg: #F7F9F7; --text: #1F2421; --muted: #5B635E; }
+  :root { --bg:#FBF1E6; --ink:#2A1E17; --terra:#C2553A; --green:#1B6B4A; --gold:#D9A441; --sadu:#A3242B; --card:#FFFDF8; --muted:#6B5646; }
   * { box-sizing: border-box; }
-  body { margin: 0; background: var(--bg); color: var(--text);
-         font: 17px/1.75 system-ui, -apple-system, "Segoe UI", Tahoma, "Noto Sans Arabic", Arial, sans-serif; }
-  header { background: var(--green); color: #fff; padding: 20px 16px; text-align: center; }
-  header .name { font-size: 1.3rem; font-weight: 700; }
-  header nav a { color: #fff; margin: 0 10px; font-size: .95rem; }
-  main { max-width: 760px; margin: 0 auto; padding: 8px 16px 40px; }
-  section { background: #fff; border-radius: 12px; padding: 4px 20px 16px; margin-top: 20px;
-             box-shadow: 0 1px 3px rgba(0,0,0,.08); }
-  h1 { color: var(--green); font-size: 1.5rem; line-height: 1.4; }
-  h2 { color: var(--green); font-size: 1.15rem; margin-top: 1.6em; }
-  a { color: var(--green); }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+         font: 17px/1.85 "IBM Plex Sans Arabic", system-ui, -apple-system, "Segoe UI", Tahoma, "Noto Sans Arabic", Arial, sans-serif; }
+  .sadu { height: 14px; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='14'%3E%3Crect width='24' height='14' fill='%23A3242B'/%3E%3Cpath d='M0 14 L6 4 L12 14 Z M12 14 L18 4 L24 14 Z' fill='%23F7EBDD'/%3E%3Cpath d='M3 14 L6 9 L9 14 Z M15 14 L18 9 L21 14 Z' fill='%232A1E17'/%3E%3Crect width='24' height='2' fill='%232A1E17'/%3E%3C/svg%3E") repeat-x; background-size: 24px 14px; }
+  header { background: var(--terra); color: #fff; text-align: center; padding: 26px 16px 22px; }
+  .icon { width: 88px; height: 88px; margin: 0 auto 10px; border-radius: 22px; background: var(--terra);
+          position: relative; overflow: hidden; box-shadow: 0 6px 16px rgba(42,30,23,.28); border: 3px solid #fff; }
+  .icon svg { position: absolute; inset: 6px 10px 18px; width: calc(100% - 20px); height: calc(100% - 24px); filter: drop-shadow(0 2px 3px rgba(90,50,20,.25)); }
+  .icon .sadu { position: absolute; left: 0; right: 0; bottom: 0; height: 12px; background-size: 21px 12px; }
+  .name { font-family: "Alexandria", sans-serif; font-weight: 700; font-size: 1.45rem; line-height: 1.4; }
+  .name span { font-weight: 500; opacity: .9; font-size: 1.05rem; display: block; }
+  nav { margin-top: 14px; display: flex; gap: 10px; justify-content: center; }
+  nav a { font-family: "Alexandria", sans-serif; font-weight: 600; font-size: .95rem; text-decoration: none;
+          color: var(--ink); background: var(--bg); padding: 6px 18px; border-radius: 999px;
+          box-shadow: 0 2px 0 rgba(42,30,23,.25); }
+  nav a:hover, nav a:focus-visible { background: var(--gold); }
+  main { max-width: 760px; margin: 0 auto; padding: 8px 14px 36px; }
+  section { position: relative; background: var(--card); border-radius: 22px; padding: 14px 22px 20px; margin-top: 30px;
+            box-shadow: 0 4px 14px rgba(90,50,20,.10); border: 2px solid #fff; outline: 1px solid rgba(42,30,23,.06); }
+  section::before { content: ""; position: absolute; top: -9px; inset-inline-start: 24px; width: 96px; height: 18px;
+            background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='14'%3E%3Crect width='24' height='14' fill='%23A3242B'/%3E%3Cpath d='M0 14 L6 4 L12 14 Z M12 14 L18 4 L24 14 Z' fill='%23F7EBDD'/%3E%3Cpath d='M3 14 L6 9 L9 14 Z M15 14 L18 9 L21 14 Z' fill='%232A1E17'/%3E%3Crect width='24' height='2' fill='%232A1E17'/%3E%3C/svg%3E") repeat-x; background-size: 24px 14px; background-position: center;
+            border-radius: 3px; transform: rotate(-4deg); opacity: .92; box-shadow: 0 1px 2px rgba(0,0,0,.15); }
+  section[dir="ltr"]::before { transform: rotate(4deg); }
+  section[lang="en"] { font-family: "IBM Plex Sans Arabic", system-ui, -apple-system, "Segoe UI", Arial, sans-serif; }
+  h1, h2 { font-family: "Alexandria", sans-serif; }
+  h1 { color: var(--terra); font-size: 1.5rem; line-height: 1.45; font-weight: 700; margin: .9em 0 .5em; }
+  h2 { color: var(--ink); font-size: 1.12rem; font-weight: 600; margin: 1.7em 0 .5em; display: flex; align-items: center; gap: 10px; }
+  h2::before { content: ""; flex: none; width: 10px; height: 10px; background: var(--terra); transform: rotate(45deg); border-radius: 2px; }
+  p, li { color: var(--ink); }
+  strong { color: var(--green); }
+  a { color: var(--terra); text-underline-offset: 3px; }
   ul { padding-inline-start: 1.3em; }
-  footer { text-align: center; color: var(--muted); font-size: .85rem; padding: 0 16px 24px; }
+  li { margin-bottom: .45em; }
+  li::marker { color: var(--gold); }
+  footer { text-align: center; color: var(--muted); font-size: .85rem; padding: 0 16px 20px; }
+  @media (max-width: 480px) {
+    body { font-size: 16px; }
+    section { padding: 12px 16px 16px; border-radius: 18px; }
+    h1 { font-size: 1.32rem; }
+  }
 </style>
 </head>
 <body>
 <header>
-  <div class="name">تحدي الديرة · Tahadi Al-Deera</div>
+  <div class="icon" aria-hidden="true"><svg viewBox="0 0 80 80"><g stroke="#fff" stroke-width="7" stroke-linejoin="round"><path d="M14 70 L18 30 L30 30 L32 22 L48 22 L50 30 L62 30 L66 70 Z" fill="#C98A5B"/><path d="M18 30 L14 70 L24 70 L26 30 Z M62 30 L66 70 L56 70 L54 30 Z" fill="#B07446"/><path d="M30 22 L33 16 L36 22 Z M38 22 L41 16 L44 22 Z M46 22 L49 16 L52 22 Z M17 30 L20 25 L23 30 Z M57 30 L60 25 L63 30 Z" fill="#B07446"/><path d="M34 70 L34 54 Q40 46 46 54 L46 70 Z" fill="#5A3A24"/><rect x="24" y="40" width="4" height="7" fill="#5A3A24"/><rect x="52" y="40" width="4" height="7" fill="#5A3A24"/><rect x="38" y="32" width="4" height="7" fill="#5A3A24"/></g><g><path d="M14 70 L18 30 L30 30 L32 22 L48 22 L50 30 L62 30 L66 70 Z" fill="#C98A5B"/><path d="M18 30 L14 70 L24 70 L26 30 Z M62 30 L66 70 L56 70 L54 30 Z" fill="#B07446"/><path d="M30 22 L33 16 L36 22 Z M38 22 L41 16 L44 22 Z M46 22 L49 16 L52 22 Z M17 30 L20 25 L23 30 Z M57 30 L60 25 L63 30 Z" fill="#B07446"/><path d="M34 70 L34 54 Q40 46 46 54 L46 70 Z" fill="#5A3A24"/><rect x="24" y="40" width="4" height="7" fill="#5A3A24"/><rect x="52" y="40" width="4" height="7" fill="#5A3A24"/><rect x="38" y="32" width="4" height="7" fill="#5A3A24"/></g></svg><div class="sadu"></div></div>
+  <div class="name">تحدي الديرة<span lang="en">Tahadi Al-Deera</span></div>
   <nav><a href="#ar">العربية</a><a href="#en" lang="en">English</a></nav>
 </header>
+<div class="sadu" aria-hidden="true"></div>
 <main>
 <section id="ar" lang="ar" dir="rtl">
 <h1>سياسة الخصوصية: تحدي الديرة</h1>
@@ -93,6 +126,7 @@
 <p>Contact: b.sebaa@gmail.com.</p>
 </section>
 </main>
+<div class="sadu" aria-hidden="true" style="max-width:760px;margin:0 auto 14px;border-radius:3px"></div>
 <footer>© 2026 Tahadi Al-Deera</footer>
 </body>
 </html>
